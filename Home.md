@@ -1,4 +1,3 @@
-Welcome to the wp3-to-sab wiki!
 
 [Microsoft Photo Story 3](http://www.microsoft.com/en-us/download/details.aspx?id=11132) creates slideshows using digital photos.  [Ken Burns Effects](http://en.wikipedia.org/wiki/Ken_Burns_effect), audio, and text are added to produce a WMV that can be viewed on Windows and mobile devices.
 
@@ -10,6 +9,10 @@ The [wp3 file format](http://file.org/extension/wp3) is a Cab file with the foll
 * X.txt
 * X.{jpg,png}
 * SoundTrackY.mp3
+
+Where X is 0 to <MSPhotoStoryPrjoct visualUnitCount> - 1
+
+Where Y is 0 to number of sound tracks -11
 
 The project.xml defines the document with the following XML structure:
 
