@@ -36,3 +36,5 @@ The project.xml defines the document with the following XML structure:
       </VisualUnit>
 
     </MSPhotoStoryProject>
+
+[Here](https://drive.google.com/open?id=0ByDMfZ-FJZsQcC00SlNpbVFvYkk) are some Sample files (requires SIL Google Docs account).
